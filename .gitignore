@@ -1,0 +1,6 @@
+# Exclude firmware downloads and all generated artifacts by default.
+*
+!/.gitignore
+!/README.md
+!/a620ms_profile.py
+!/test_profile.py
